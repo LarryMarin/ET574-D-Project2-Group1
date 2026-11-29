@@ -14,3 +14,5 @@ ID,TYPE,COMMIT #,STATUS,DESCRIPTION,REPORTER,ASSIGNEE,DUE,CREATED,RESOLVED,NOTES
 13,Feature,c6ce779,Closed,Implemented area_of_circle function,Andrel,Andrel,,11/23/26,11/23/26,Calculates the area of a circle
 14,Test,77d269b,Closed,Added test cases for area_of_circle,Andrel,Andrel,,11/23/26,11/23/26,Tested normal and invalid inputs
 15,Enhancement,8337fed,Closed,Removed test cases for both functions,Andrel,Andrel,,11/23/26,11/23/26,Test cases were removed in this commit
+a4cbccf,Add tests for power and circle area functions,Jeremiah
+4583d96,Implement Factorial and is_prime functions,Jeremiah
