@@ -61,7 +61,41 @@ class TestMyMath(unittest.TestCase):
             mean([1, "two", 3])  
 
     
-    
+     # ----- pow -----
+    # test basic power calculations
+    def test_pow_basic(self):
+        self.assertEqual(pow(2, 3), 8)
+        self.assertEqual(pow(5, 2), 25)
+        self.assertEqual(pow(10, 0), 1)
+        self.assertEqual(pow(7, 1), 7)
+
+    # test negative exponents
+    def test_pow_negative_exponents(self):
+        self.assertAlmostEqual(pow(2, -2), 0.25)
+        self.assertAlmostEqual(pow(4, -1), 0.25)
+
+    # test special cases
+    def test_pow_special_cases(self):
+        self.assertEqual(pow(0, 5), 0)
+        self.assertEqual(pow(1, 100), 1)
+    # ----- area_of_circle -----
+    # test basic circle area calculations
+    def test_area_of_circle_basic(self):
+        self.assertAlmostEqual(area_of_circle(1), 3.141592653589793)
+        self.assertAlmostEqual(area_of_circle(2), 12.566370614359172)
+        self.assertAlmostEqual(area_of_circle(5), 78.53981633974483)
+
+    # test zero radius
+    def test_area_of_circle_zero(self):
+        self.assertEqual(area_of_circle(0), 0)
+
+    # test invalid radius
+    def test_area_of_circle_bad_inputs(self):
+        with self.assertRaises((TypeError, ValueError)):
+            area_of_circle(-1)
+
+        with self.assertRaises((TypeError, ValueError)):
+            area_of_circle("5")   
 if __name__ == "__main__":
     unittest.main(verbosity=2)
 
