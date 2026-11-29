@@ -126,6 +126,47 @@ def area_of_circle(r):
 #factorial function
 
 
+"""
+function name: factorial(n)
+purpose: Calculates the factorial of a non-negative integer.
+parameters: n (int): A non-negative integer.
+return value(s): (int): The factorial of n.
+"""
+
+def factorial(n):
+    if isinstance(n, bool) or not isinstance(n, int):
+        raise TypeError("n must be an integer")
+
+    if n < 0:
+        raise ValueError("n must be non-negative")
+
+    result = 1
+
+    for i in range(1, n + 1):
+        result *= i
+
+    return result
+
+"""
+function name: is_prime(n)
+purpose: Determines whether a number is prime.
+parameters: n (int): An integer to check.
+return value(s): (bool): True if prime, False otherwise.
+"""
+
+def is_prime(n):
+    if isinstance(n, bool) or not isinstance(n, int):
+        raise TypeError("n must be an integer")
+
+    if n < 2:
+        return False
+
+    for i in range(2, n):
+        if n % i == 0:
+            return False
+
+    return True
+
 
 
 
