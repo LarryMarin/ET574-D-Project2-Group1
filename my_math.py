@@ -123,7 +123,7 @@ def area_of_circle(r):
 
 
 
-#factorial function
+#Jeremiah functions
 
 
 """
