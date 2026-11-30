@@ -142,12 +142,19 @@ if __name__ == "__main__":
     unittest.main(verbosity=2)
 
        # -------- divisors --------
+    # Test typical values: 1 has only one divisor,
+    # # 6 has four divisors, 12 has six divisors,
+    # # and 7 has two divisors.
 
     def test_divisors_basic(self):
         self.assertEqual(divisors(1), [1])
         self.assertEqual(divisors(6), [1, 2, 3, 6])
         self.assertEqual(divisors(12), [1, 2, 3, 4, 6, 12])
         self.assertEqual(divisors(7), [1, 7])
+        # Test invalid inputs: zero and negative numbers
+        # raise a ValueError because n must be positive.
+        # Decimal numbers, strings, and booleans raise a
+       # TypeError because n must be an integer.
 
     def test_divisors_bad_inputs(self):
         with self.assertRaises(ValueError):
@@ -168,7 +175,11 @@ if __name__ == "__main__":
     unittest.main(verbosity=2)
         
         # -------- sqrt --------
-    
+    # Test typical values: the square root of 0, 1, 4, 9,
+    # and 25 should return 0, 1, 2, 3, and 5.
+    # Also test the square root of 2 to check that the
+    # function handles decimal results accurately.
+
     def test_sqrt_basic(self):
         self.assertAlmostEqual(sqrt(0), 0)
         self.assertAlmostEqual(sqrt(1), 1)
@@ -176,6 +187,11 @@ if __name__ == "__main__":
         self.assertAlmostEqual(sqrt(9), 3)
         self.assertAlmostEqual(sqrt(25), 5)
         self.assertAlmostEqual(sqrt(2), 1.41421356, places=5)
+        
+    # Test invalid inputs: strings and booleans raise a
+    # TypeError because the input must be a number.
+    # Negative numbers raise a ValueError because the
+    # square root of a negative number is not supported.
 
     def test_sqrt_bad_inputs(self):
         with self.assertRaises(TypeError):
