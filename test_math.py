@@ -1,5 +1,5 @@
 import unittest
-from my_math import fibonacci, mean, divisors, sqrt, pow, area_of_circle, factorial, is_prime
+from my_math import fibonacci, mean, pow, area_of_circle, factorial, is_prime, divisors, sqrt
 
 class TestMyMath(unittest.TestCase):
     # ----- fibonacci-----
@@ -141,4 +141,48 @@ class TestMyMath(unittest.TestCase):
 if __name__ == "__main__":
     unittest.main(verbosity=2)
 
-   
+       # -------- divisors --------
+
+    def test_divisors_basic(self):
+        self.assertEqual(divisors(1), [1])
+        self.assertEqual(divisors(6), [1, 2, 3, 6])
+        self.assertEqual(divisors(12), [1, 2, 3, 4, 6, 12])
+        self.assertEqual(divisors(7), [1, 7])
+
+    def test_divisors_bad_inputs(self):
+        with self.assertRaises(ValueError):
+            divisors(0)
+
+        with self.assertRaises(ValueError):
+            divisors(-5)
+
+        with self.assertRaises(TypeError):
+            divisors(2.5)
+
+        with self.assertRaises(TypeError):
+            divisors("10")
+
+        with self.assertRaises(TypeError):
+            divisors(True)
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
+        
+        # -------- sqrt --------
+    
+    def test_sqrt_basic(self):
+        self.assertAlmostEqual(sqrt(0), 0)
+        self.assertAlmostEqual(sqrt(1), 1)
+        self.assertAlmostEqual(sqrt(4), 2)
+        self.assertAlmostEqual(sqrt(9), 3)
+        self.assertAlmostEqual(sqrt(25), 5)
+        self.assertAlmostEqual(sqrt(2), 1.41421356, places=5)
+
+    def test_sqrt_bad_inputs(self):
+        with self.assertRaises(TypeError):
+            sqrt("4")
+
+        with self.assertRaises(TypeError):
+            sqrt(True)
+
+        with self.assertRaises(ValueError):
+            sqrt(-1)
