@@ -5,5 +5,5 @@
 | Member | Functions Written | Tests Written For |
 |--------|-------------------|-------------------|
 | Larry Marin | `sqrt(x)`, `divisors(n)` | Jeremiah's functions: `factorial(n)`, `is_prime(n)` |
-| Jeremiah | `factorial(n)`, `is_prime(n)` | Andrel's functions: `pow(x, y)`, `area_of_circle(r)` |
+| Jeremiah Watts| `factorial(n)`, `is_prime(n)` | Andrel's functions: `pow(x, y)`, `area_of_circle(r)` |
 | Andrel Sheppard | `pow(x, y)`, `area_of_circle(r)` | Larry's functions: `sqrt(x)`, `divisors(n)` |
