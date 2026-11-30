@@ -96,7 +96,7 @@ Return value(s): (float): The area of the circle.
 
 """
 
-from math import pi
+pi = 3.14159
 
 def area_of_circle(r):
     """
@@ -116,7 +116,7 @@ def area_of_circle(r):
         raise ValueError("Radius cannot be negative.")
 
    
-    return pi * pow(r, 2)
+    return 3.14159 * pow(r, 2)
 
 
 
