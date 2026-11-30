@@ -222,8 +222,13 @@ def sqrt(x):
     guess = x
     if x == 0:
         return 0.0
-    for i in range(50):
-        guess = (guess + x/guess)/2.0
+    for i in range(1100):
+        new_guess = (guess + x/guess)/2.0
+        if new_guess == guess:
+            break
+        guess = new_guess
+
+    return guess
 
     return guess
 
