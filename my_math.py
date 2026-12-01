@@ -76,13 +76,21 @@ def pow(x, y):
     if not isinstance(x, (int, float)) or isinstance(x, bool):
         raise TypeError("The base must be a number.")
 
-    if not isinstance(y, (int, float)) or isinstance(y, bool):
-        raise TypeError("The exponent must be a number.")
+    if not isinstance(y, int) or isinstance(y, bool):
+        raise TypeError("The exponent must be an integer.")
 
     if x == 0 and y < 0:
         raise ValueError("Zero cannot have a negative exponent.")
 
-    return x ** y
+    result = 1
+
+    for i in range(abs(y)):
+        result *= x
+
+    if y < 0:
+        result = 1 / result
+
+    return result
 
 
 """
