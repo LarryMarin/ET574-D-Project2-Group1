@@ -104,7 +104,7 @@ Return value(s): (float): The area of the circle.
 
 """
 
-pi = 3.14159
+pi = 3.141592653589793
 
 def area_of_circle(r):
     """
@@ -124,7 +124,7 @@ def area_of_circle(r):
         raise ValueError("Radius cannot be negative.")
 
    
-    return 3.14159 * pow(r, 2)
+    return pi * pow(r, 2)
 
 
 
@@ -237,7 +237,3 @@ def sqrt(x):
         guess = new_guess
 
     return guess
-
-    return guess
-
-
