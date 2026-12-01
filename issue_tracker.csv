@@ -9,10 +9,28 @@ ID,TYPE,COMMIT #,STATUS,DESCRIPTION,REPORTER,ASSIGNEE,DUE,CREATED,RESOLVED,NOTES
 8,Enhancement,a6281e3,Closed,Added input checks to sqrt function,Larry,Larry,,11/18/26,11/18/26,TypeError for strings and booleans; ValueError for negatives
 9,Test,6f1efd8,Closed,Added test cases for sqrt function,Larry,Larry,,11/18/26,11/18/26,2 tests: basic and zero
 10,Task,c6819b3,Closed,Created issue_tracker.csv,Larry,Larry,,11/18/26,11/18/26,
-11,Feature,ff09349,Closed,Implemented pow function with input validation,Andrel,Andrel,,11/23/26,11/23/26,Supports positive and negative exponents
-12,Test,6ca0bf0,Closed,Added test cases for pow function,Andrel,Andrel,,11/23/26,11/23/26,Tested normal and invalid inputs
-13,Feature,c6ce779,Closed,Implemented area_of_circle function,Andrel,Andrel,,11/23/26,11/23/26,Calculates the area of a circle
-14,Test,77d269b,Closed,Added test cases for area_of_circle,Andrel,Andrel,,11/23/26,11/23/26,Tested normal and invalid inputs
-15,Enhancement,8337fed,Closed,Removed test cases for both functions,Andrel,Andrel,,11/23/26,11/23/26,Test cases were removed in this commit
-a4cbccf,Add tests for power and circle area functions,Jeremiah
-4583d96,Implement Factorial and is_prime functions,Jeremiah
+11,Test,57ff862,Closed,Removed the test cases created for own functions,Larry,Larry,,11/19/26,11/19/26,
+12,Feature,ff09349,Closed,Implemented pow function with input validation,Andrel,Andrel,,11/23/26,11/23/26,Supports positive and negative exponents
+13,Test,6ca0bf0,Closed,Added test cases for pow function,Andrel,Andrel,,11/23/26,11/23/26,Tested normal and invalid inputs
+14,Feature,c6ce779,Closed,Implemented area_of_circle function,Andrel,Andrel,,11/23/26,11/23/26,Calculates the area of a circle
+15,Test,77d269b,Closed,Added test cases for area_of_circle,Andrel,Andrel,,11/23/26,11/23/26,Tested normal and invalid inputs
+16,Enhancement,8337fed,Closed,Removed test cases for both functions,Andrel,Andrel,,11/23/26,11/23/26,Test cases were removed in this commit
+17,Task,8502bda,Closed,Added Andrel's commits to issue_tracker.csv,Andrel,Andrel,,11/23/26,11/23/26,
+18,Feature,4583d96,Closed,Implemented factorial and is_prime functions,Jeremiah,Jeremiah,,11/29/26,11/29/26,
+19,Test,a4cbccf,Closed,Added tests for pow and area_of_circle functions,Jeremiah,Jeremiah,,11/29/26,11/29/26,
+20,Task,5be06ab,Closed,Updated issue tracker,Jeremiah,Jeremiah,,11/29/26,11/29/26,
+21,Documentation,b54ba21,Closed,Added name to functions,Jeremiah,Jeremiah,,11/29/26,11/29/26,
+22,Documentation,cee8630,Closed,Made README.md,Jeremiah,Jeremiah,,11/29/26,11/29/26,
+23,Test,a1a5554,Closed,Added test functions for factorial and is_prime,Larry,Larry,,11/29/26,11/29/26,
+24,Test,7db43c8,Closed,Added tests for sqrt and divisors functions,Andrel,Andrel,,11/30/26,11/30/26,
+25,Test,9208ff6,Closed,Updated tests,Andrel,Andrel,,11/30/26,11/30/26,
+26,Documentation,0c8cba4,Closed,Added top comment with name and student ID,Larry,Larry,,11/30/26,11/30/26,
+27,Documentation,bf48f36,Closed,Updated README.md,Larry,Larry,,11/30/26,11/30/26,
+28,Task,38c056d,Closed,Merged branch 'main',Larry,Larry,,11/30/26,11/30/26,
+29,Bug,f69582d,Closed,Fixed sqrt function to handle bigger numbers,Larry,Larry,,11/30/26,11/30/26,Loop now runs enough times for large inputs
+30,Bug,aa8171b,Closed,Fixed area_of_circle function,Andrel,Andrel,,11/30/26,11/30/26,
+31,Bug,2a7d3dd,Closed,Fixed area_of_circle function,Andrel,Andrel,,11/30/26,11/30/26,
+32,Bug,c314475,Closed,Fixed area_of_circle function,Andrel,Andrel,,11/30/26,11/30/26,
+33,Task,c0456d0,Closed,Merged branch 'main',Andrel,Andrel,,11/30/26,11/30/26,
+34,Enhancement,7cbfa8f,Closed,Fixed pow function to not use **,Andrel,Andrel,,11/30/26,11/30/26,Now uses a loop
+35,Bug,96a70bb,Closed,Made pi longer so a test does not fail; return in area_of_circle now uses pi,Larry,Larry,,12/01/26,12/01/26,
