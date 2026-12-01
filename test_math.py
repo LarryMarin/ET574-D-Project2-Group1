@@ -1,6 +1,10 @@
+<<<<<<< HEAD
 #Larry Marin SID: 23656183
 #Andrel Sheppard SID: 24777528
 
+=======
+# Jeremiah Watts SID:24595993
+>>>>>>> 09ebe19 (Adding name and sid to top of python files)
 import unittest
 from my_math import fibonacci, mean, pow, area_of_circle, factorial, is_prime, divisors, sqrt
 
